@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+<title id="title">Selected Flagship Projects — Govind Chudari</title>
+<desc id="desc">Four luxury project cards in an obsidian, champagne and emerald visual system.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080b09"/><stop offset="1" stop-color="#111b14"/></linearGradient>
+ <linearGradient id="gold"><stop stop-color="#9a7a48"/><stop offset=".5" stop-color="#f0dcae"/><stop offset="1" stop-color="#9a7a48"/></linearGradient>
+ <linearGradient id="emerald"><stop stop-color="#0b5139"/><stop offset="1" stop-color="#1a9a69"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#000" flood-opacity=".38"/></filter>
+</defs>
+<rect width="1200" height="650" rx="28" fill="url(#bg)" stroke="#806b49" stroke-width="1.5"/>
+<text x="52" y="66" fill="#d7c49a" font-family="Georgia,serif" font-size="17" letter-spacing="5">06 / SELECTED WORK</text>
+<text x="52" y="119" fill="#f1eee6" font-family="Georgia,serif" font-size="42">Flagship projects<span fill="#d7c49a">.</span></text>
+<text x="54" y="151" fill="#9fa99f" font-family="Arial,sans-serif" font-size="15" letter-spacing="1">A selection of systems, products and experiments.</text>
+<!-- card 1 -->
+<g filter="url(#shadow)">
+ <rect x="48" y="190" width="540" height="190" rx="20" fill="#101812" stroke="#8e754d"/>
+ <rect x="48" y="190" width="5" height="190" rx="2" fill="url(#gold)"/>
+ <circle cx="91" cy="232" r="20" fill="#193d2b" stroke="#b99a61"/>
+ <path d="M82 232l7-8 7 8-7 8z" fill="none" stroke="#ead8ad" stroke-width="1.5"/>
+ <text x="125" y="237" fill="#ead8ad" font-family="Georgia,serif" font-size="25">VaultMind</text>
+ <rect x="421" y="213" width="135" height="26" rx="13" fill="#163d2b" stroke="#438b65"/>
+ <text x="488" y="231" fill="#9ce2bc" text-anchor="middle" font-family="Arial" font-size="11" letter-spacing="1">TOP 10 · iDEA 2.0</text>
+ <text x="78" y="280" fill="#d9ded7" font-family="Arial" font-size="16">AI-assisted fraud detection for Union Bank of India.</text>
+ <text x="78" y="306" fill="#aab5aa" font-family="Arial" font-size="14">Behaviour analysis · risk signals · evidence workflows</text>
+ <path d="M78 329H555" stroke="#34483a"/>
+ <text x="78" y="355" fill="#d7c49a" font-family="monospace" font-size="13">REACT  /  FASTAPI  /  REDIS  /  SUPABASE  /  DOCKER</text>
+</g>
+<!-- card 2 -->
+<g filter="url(#shadow)">
+ <rect x="612" y="190" width="540" height="190" rx="20" fill="#101812" stroke="#456b52"/>
+ <rect x="612" y="190" width="5" height="190" rx="2" fill="url(#emerald)"/>
+ <circle cx="655" cy="232" r="20" fill="#163d2b" stroke="#438b65"/>
+ <path d="M646 226h18v13h-18zM650 222h10" fill="none" stroke="#9ce2bc" stroke-width="1.5"/>
+ <text x="689" y="237" fill="#ead8ad" font-family="Georgia,serif" font-size="25">BillFlow</text>
+ <text x="642" y="280" fill="#d9ded7" font-family="Arial" font-size="16">Multi-tenant smart billing and cloud storage engine.</text>
+ <text x="642" y="306" fill="#aab5aa" font-family="Arial" font-size="14">Usage metering · cost aggregation · automated invoicing</text>
+ <path d="M642 329H1119" stroke="#34483a"/>
+ <text x="642" y="355" fill="#d7c49a" font-family="monospace" font-size="13">REACT  /  FLASK  /  MINIO  /  REDIS  /  DOCKER</text>
+</g>
+<!-- card 3 -->
+<g filter="url(#shadow)">
+ <rect x="48" y="405" width="540" height="190" rx="20" fill="#101812" stroke="#456b52"/>
+ <rect x="48" y="405" width="5" height="190" rx="2" fill="url(#emerald)"/>
+ <circle cx="91" cy="447" r="20" fill="#163d2b" stroke="#438b65"/>
+ <path d="M81 447h20M91 437v20M84 440l14 14" stroke="#9ce2bc" fill="none" stroke-width="1.5"/>
+ <text x="125" y="452" fill="#ead8ad" font-family="Georgia,serif" font-size="25">CyberShield</text>
+ <text x="78" y="495" fill="#d9ded7" font-family="Arial" font-size="16">Disinformation and campaign detection pipeline.</text>
+ <text x="78" y="521" fill="#aab5aa" font-family="Arial" font-size="14">NLP analysis · web intelligence · signal extraction</text>
+ <path d="M78 544H555" stroke="#34483a"/>
+ <text x="78" y="570" fill="#d7c49a" font-family="monospace" font-size="13">PYTHON  /  NLTK  /  PANDAS  /  BEAUTIFULSOUP</text>
+</g>
+<!-- card 4 -->
+<g filter="url(#shadow)">
+ <rect x="612" y="405" width="540" height="190" rx="20" fill="#101812" stroke="#8e754d"/>
+ <rect x="612" y="405" width="5" height="190" rx="2" fill="url(#gold)"/>
+ <circle cx="655" cy="447" r="20" fill="#193d2b" stroke="#b99a61"/>
+ <circle cx="655" cy="442" r="6" fill="none" stroke="#ead8ad"/><path d="M644 460q11-16 22 0" fill="none" stroke="#ead8ad"/>
+ <text x="689" y="452" fill="#ead8ad" font-family="Georgia,serif" font-size="25">Confession Wall</text>
+ <text x="642" y="495" fill="#d9ded7" font-family="Arial" font-size="16">Anonymous campus community with live updates.</text>
+ <text x="642" y="521" fill="#aab5aa" font-family="Arial" font-size="14">Realtime posts · moderation · college community</text>
+ <path d="M642 544H1119" stroke="#34483a"/>
+ <text x="642" y="570" fill="#d7c49a" font-family="monospace" font-size="13">NEXT.JS  /  REACT  /  NODE  /  MONGODB  /  SOCKET.IO</text>
+</g>
+<text x="52" y="628" fill="#77847a" font-family="monospace" font-size="10" letter-spacing="2">SELECTED SYSTEMS · BUILT WITH CURIOSITY AND INTENT</text>
+</svg>

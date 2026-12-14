@@ -22,14 +22,12 @@
 
 <br/><br/>
 
-## Selected Flagship Projects
+<div align="center">
 
-| Project | Highlights & Impact | Stack |
-| :--- | :--- | :--- |
-| **[VaultMind](https://github.com/govindchudari)** | AI-assisted fraud detection for Union Bank of India **iDEA 2.0 — Top 10 teams nationally**. | `React` · `FastAPI` · `Redis` · `Supabase` · `Docker` |
-| **[BillFlow](https://github.com/govindchudari)** | Multi-tenant cloud storage billing engine with usage metering and automated invoicing. | `React` · `Flask` · `MinIO` · `Redis` · `Docker` |
-| **[CyberShield](https://github.com/govindchudari)** | Disinformation and anti-India campaign detection project associated with the **MP Police & SBI Hackathon 2025**. | `Python` · `NLTK` · `Pandas` · `BeautifulSoup` |
-| **[Confession Wall](https://github.com/govindchudari)** | Anonymous campus social platform with real-time updates and moderation. | `Next.js` · `React` · `Node.js` · `MongoDB` · `Socket.io` |
+<!-- FLAGSHIP PROJECTS — luxury card layout instead of GitHub's default table -->
+<img src="projects.svg?v=3" width="100%" alt="Selected flagship projects" />
+
+</div>
 
 <br/><br/>
 
